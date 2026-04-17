@@ -1,0 +1,47 @@
+@font-face {
+    font-family: "Poppins-Medium.ttf";
+    src: url("fonts/Poppins-Medium.ttf");
+}
+
+body {
+    background-color: rgba(192, 50, 50, 0.7);
+}
+
+h1 {
+    color: azure;
+    text-align: center;
+    margin-top: 200px;
+    font-family: "Poppins-Medium.ttf";
+    text-transform: capitalize;
+    font-weight: 500;
+}
+span{
+    text-transform: uppercase;
+}
+th,td{
+    border: 1px solid white;
+    color: antiquewhite;
+      font-family: "Poppins-Medium.ttf";
+}
+table{
+     border-collapse:collapse;
+     width: 100%;
+}
+.container{
+       margin: 70px 70px;
+    margin-bottom:30px auto;
+    margin-top:-15px;
+
+}
+.sec1{
+    border: none;
+    border-left: 1px solid;
+    color: antiquewhite;
+    border-right:1px solid ;
+}
+td{
+    padding: 14px;
+}
+.tbl1{
+    border-bottom: none;
+}
